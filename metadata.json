@@ -1,0 +1,6 @@
+{
+  "name": "Business Energy Bill Calculator UK | Energy Solutions",
+  "description": "Estimate your monthly and annual UK business electricity or gas costs using annual consumption, unit rate, daily standing charge, or monthly spend, and request a free tariff review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
